@@ -8,7 +8,7 @@ You can also overwrite the css properties rather than using the default ```varia
 
 | CSS Property | Description |
 |--------------|-------------|
-| --primary-color | Primary color used for elements such as buttons, links, etc. |
+| --primary-color | Primary color used for certain elements. |
 | --secondary-color | Secondary color used for accenting certain elements. |
 | --background-color-property | Background color property for elements. |
 | --background-transparency | Transparency level of the background color. |
