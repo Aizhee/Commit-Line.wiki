@@ -1,5 +1,9 @@
-# [Online Designer](https://aizhee.github.io/Commit-Line/designer.html)
+# Online Designer
+For using the Demo website, you may use the [Online Designer](https://aizhee.github.io/Commit-Line/designer.html), copy the code and regenerate.
 
+[![SVDDO.png](https://s12.gifyu.com/images/SVDDO.png)](https://gifyu.com/image/SVDDO)
+
+# Variable CSS Table
 You can also overwrite the css properties rather than using the default ```variables.css``` in your code
 
 | CSS Property | Description |
