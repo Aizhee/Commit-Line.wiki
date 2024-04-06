@@ -6,64 +6,65 @@ For using the Demo website, you may use the [Online Designer](https://aizhee.git
 # Variable CSS Table
 You can also overwrite the css properties rather than using the default ```variables.css``` in your code
 
-| CSS Property | Description |
-|--------------|-------------|
-| --primary-color | Primary color used for certain elements. |
-| --secondary-color | Secondary color used for accenting certain elements. |
-| --background-color-property | Background color property for elements. |
-| --background-transparency | Transparency level of the background color. |
-| --text-color-title | Color of title text. |
-| --text-color-primary | Primary color of text content. |
-| --text-color-secondary | Secondary color of text content. |
-| --content-background-color | Background color of content areas. |
-| --content-background-color-alpha | Background color of content areas with alpha transparency. |
-| --content-border-color | Border color of content areas. |
-| --content-border-radius | Border radius of content areas. |
-| --content-border-width | Border width of content areas. |
-| --content-border-style | Border style of content areas. |
-| --content-max-width | Maximum width of content areas. |
-| --content-padding | Padding of content areas. |
-| --font-family-global | Global font family used throughout the application. |
-| --margin-top-time | Margin top for time elements. |
-| --font-size-title | Font size of title text. |
-| --font-size-commit-message | Font size of commit messages. |
-| --font-size-commit-time | Font size of commit timestamps. |
-| --font-weight-title | Font weight of title text. |
-| --font-weight-commit-message | Font weight of commit messages. |
-| --font-weight-commit-time | Font weight of commit timestamps. |
-| --pointer-type | Type of cursor pointer used for interactive elements. (only accepts arrow or line)|
-| --branch-color | Color of branch lines in the timeline. |
-| --branch-thickness | Thickness of branch lines. |
-| --branch-width | Width of branch lines. |
-| --pointer-size-arrow | Size of arrow pointer used in tooltips or markers. |
-| --vertical-ruler-thickness | Thickness of vertical ruler lines. |
-| --vertical-ruler-color-start | Start color of vertical ruler gradient. |
-| --vertical-ruler-color-start-alpha | Alpha transparency of start color in vertical ruler gradient. |
-| --vertical-ruler-color-end | End color of vertical ruler gradient. |
-| --vertical-ruler-color-end-alpha | Alpha transparency of end color in vertical ruler gradient. |
-| --dot-size | Size of dots representing commits. |
-| --dot-border-radius | Border radius of dots representing commits. |
-| --pointer-position | Position of pointer elements. |
-| --dot-box-shadow-color | Box shadow color of dots representing commits. |
-| --dot-box-shadow-color-alpha | Alpha transparency of box shadow color. |
-| --horizontal-shadow | Horizontal shadow of elements. |
-| --vertical-shadow | Vertical shadow of elements. |
-| --blur-radius | Blur radius of shadow effects. |
-| --transition-property-seconds | Duration of transition effects in seconds. |
-| --transition-property-bezier-curve | Bezier curve used for transition effects. |
-| --hover-content-background-color | Background color of content areas on hover. |
-| --hover-content-background-color-alpha | Background color of content areas on hover with alpha transparency. |
-| --hover-content-border-color | Border color of content areas on hover. |
-| --content-text-gradient-background | Background gradient of text content. |
-| --content-text-fill-color | Fill color of text content. |
-| --hover-content-border-style | Border style of content areas on hover. |
-| --hover-content-border-radius | Border radius of content areas on hover. |
-| --hover-content-border-width | Border width of content areas on hover. |
-| --hover-content-padding | Padding of content areas on hover. |
-| --hover-box-shadow-color-main | Main color of box shadow on hover. |
-| --hover-box-shadow-color-main-alpha | Alpha transparency of main color of box shadow on hover. |
-| --content-horizontal-shadow | Horizontal shadow of content areas. |
-| --content-vertical-shadow | Vertical shadow of content areas. |
-| --content-blur-radius | Blur radius of shadow effects for content areas. |
+|CSS Property                          |Description                                                                 |Value                              |
+|--------------------------------------|----------------------------------------------------------------------------|-----------------------------------|
+|--primary-color                       |Primary color used for certain elements.                                    |`RGB Color`                                                                                                                                                                             |
+|--secondary-color                     |Secondary color used for accenting certain elements.                        |`RGB Color`                                                                                                                                                                             |
+|--background-color-property           |Background color property for elements.                                     |`RGB Color`                                                                                                                                                                             |
+|--background-transparency             |Transparency level of the background color.                                 |`Int (0-1)`                                                                                                                                                                             |
+|--text-color-title                    |Color of title text.                                                        |`RGB Color`                                                                                                                                                                             |
+|--text-color-primary                  |Primary color of text content.                                              |`RGB Color`                                                                                                                                                                             |
+|--text-color-secondary                |Secondary color of text content.                                            |`RGB Color`                                                                                                                                                                             |
+|--content-background-color            |Background color of content areas.                                          |`RGB Color`                                                                                                                                                                             |
+|--content-background-color-alpha      |Background color of content areas with alpha transparency.                  |`Int (0-1)`                                                                                                                                                                             |
+|--content-border-color                |Border color of content areas.                                              |`RGB Color`                                                                                                                                                                             |
+|--content-border-radius               |Border radius of content areas.                                             |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--content-border-width                |Border width of content areas.                                              |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--content-border-style                |Border style of content areas.                                              |`dotted`, `dashed`, `solid`, `double`, `groove`, `ridge`, `inset`, `outset`, `none`,`hidden`                                                                                            |
+|--content-max-width                   |Maximum width of content areas.                                             |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--content-padding                     |Padding of content areas.                                                   |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--font-family-global                  |Global font family used throughout the application. (Google Fonts Supported)|`font family`                                                                                                                                                                           |
+|--margin-top-time                     |Margin top for time elements.                                               |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--font-size-title                     |Font size of title text.                                                    |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--font-size-commit-message            |Font size of commit messages.                                               |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--font-size-commit-time               |Font size of commit timestamps.                                             |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--font-weight-title                   |Font weight of title text.                                                  |`font weight`                                                                                                                                                                           |
+|--font-weight-commit-message          |Font weight of commit messages.                                             |`font weight`                                                                                                                                                                           |
+|--font-weight-commit-time             |Font weight of commit timestamps.                                           |`font weight`                                                                                                                                                                           |
+|--pointer-type                        |Type of pointer of the content. (only accepts arrow or line)                |`arrow`, `line`                                                                                                                                                                         |
+|--branch-color                        |Color of branch lines in the timeline.                                      |`RGB Color`                                                                                                                                                                             |
+|--branch-thickness                    |Thickness of branch lines.                                                  |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--branch-width                        |Width of branch lines.                                                      |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--pointer-size-arrow                  |Size of arrow pointer used in tooltips or markers.                          |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--vertical-ruler-thickness            |Thickness of vertical ruler lines.                                          |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--vertical-ruler-color-start          |Start color of vertical ruler gradient.                                     |`RGB Color`                                                                                                                                                                             |
+|--vertical-ruler-color-start-alpha    |Alpha transparency of start color in vertical ruler gradient.               |`Int (0-1)`                                                                                                                                                                             |
+|--vertical-ruler-color-end            |End color of vertical ruler gradient.                                       |`RGB Color`                                                                                                                                                                             |
+|--vertical-ruler-color-end-alpha      |Alpha transparency of end color in vertical ruler gradient.                 |`Int (0-1)`                                                                                                                                                                             |
+|--dot-size                            |Size of dots representing commits.                                          |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--dot-border-radius                   |Border radius of dots representing commits.                                 |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--pointer-position                    |Position of pointer elements.                                               |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--dot-box-shadow-color                |Box shadow color of dots representing commits.                              |`RGB Color`                                                                                                                                                                             |
+|--dot-box-shadow-color-alpha          |Alpha transparency of box shadow color.                                     |`Int (0-1)`                                                                                                                                                                             |
+|--horizontal-shadow                   |Horizontal shadow of elements.                                              |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--vertical-shadow                     |Vertical shadow of elements.                                                |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--blur-radius                         |Blur radius of shadow effects.                                              |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--transition-property-seconds         |Duration of transition effects in seconds.                                  |`Seconds`                                                                                                                                                                               |
+|--transition-property-bezier-curve    |Bezier curve used for transition effects.                                   |`ease`, `linear`, `ease-in`, `ease-out`, `ease-in-out`, `cubic-bezier(n,n,n,n)`                                                                                                         |
+|--hover-content-background-color      |Background color of content areas on hover.                                 |`RGB Color`                                                                                                                                                                             |
+|--hover-content-background-color-alpha|Background color of content areas on hover with alpha transparency.         |`Int (0-1)`                                                                                                                                                                             |
+|--hover-content-border-color          |Border color of content areas on hover.                                     |`RGB Color`                                                                                                                                                                             |
+|--content-text-gradient-background    |Background gradient of text content.                                        |[`Gradient`](https://cssgradient.io)                                                                                                                                                    |
+|--content-text-fill-color             |Fill color of text content.                                                 |`Transparent`, `Color`                                                                                                                                                                  |
+|--hover-content-border-style          |Border style of content areas on hover.                                     |`dotted`, `dashed`, `solid`, `double`, `groove`, `ridge`, `inset`, `outset`, `none`,`hidden`                                                                                            |
+|--hover-content-border-radius         |Border radius of content areas on hover.                                    |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--hover-content-border-width          |Border width of content areas on hover.                                     |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--hover-content-padding               |Padding of content areas on hover.                                          |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--hover-box-shadow-color-main         |Main color of box shadow on hover.                                          |`RGB Color`                                                                                                                                                                             |
+|--hover-box-shadow-color-main-alpha   |Alpha transparency of main color of box shadow on hover.                    |`Int (0-1)`                                                                                                                                                                             |
+|--content-horizontal-shadow           |Horizontal shadow of content areas.                                         |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--content-vertical-shadow             |Vertical shadow of content areas.                                           |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+|--content-blur-radius                 |Blur radius of shadow effects for content areas.                            |`Pixels (px)`, `Percentage (%)`, `Viewport Width (vw)`, `Viewport Height (vh)`, `Em (em)`, `Root Em (rem)`, `Inch (in)`, `Centimeter (cm)`, `Millimeter (mm)`, `Point (pt)`, `Pica (pc)`|
+
 
 Use these properties to customize the appearance of your Commit-Line timeline according to your preferences.
